@@ -1,0 +1,27 @@
+CYBER RESCUE — SOC RED UI REDESIGN
+
+This is a FRONTEND PATCH, not a replacement project.
+It contains only two updated files:
+- frontend/components/CyberEscape.tsx
+- frontend/app/globals.css
+
+Before applying, stop the Next.js dev server with CTRL+C.
+From your project root (cyber-rescue-v2-next-django), extract this patch so the two files replace the existing files at those paths.
+
+Example:
+  unzip -o cyber-rescue-ui-redesign-patch.zip -d .
+
+Then restart:
+  cd frontend
+  npm run dev
+
+Keep your existing .env.local, package.json, package-lock.json, backend, database and migrations unchanged.
+The backend API contract and game mechanics have not been changed.
+
+After applying, test:
+1. Start a new session.
+2. Submit the first mission answer.
+3. Request a hint and verify the -50 point deduction.
+4. Complete all five missions and verify the final score.
+
+Note: the patch was prepared from the project source and the TypeScript/JSX was reviewed, but a production build could not be run in the packaging environment because dependency installation timed out. Run `npm run build` on your machine to validate in your installed environment.

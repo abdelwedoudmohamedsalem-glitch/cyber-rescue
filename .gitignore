@@ -1,0 +1,44 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Django
+staticfiles/
+media/
+
+# Node.js / Next.js
+node_modules/
+.next/
+out/
+npm-debug.log*
+
+# Archives and large files
+*.tar
+*.tar.gz
+*.zip
+
+# IDE and system files
+.vscode/
+.idea/
+.DS_Store
+
+# Django environment and Python cache
+backend/.env
+__pycache__/
+*.py[cod]
+
+# Next.js generated files
+.next/
+frontend/.env.local
+
+# Archives
+*.tar.gz
+*.backup

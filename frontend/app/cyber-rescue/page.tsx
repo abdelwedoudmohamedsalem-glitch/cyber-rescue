@@ -1,0 +1,1 @@
+import CyberEscape from "@/components/CyberEscape"; export default function CyberRescuePage(){return <CyberEscape/>}
